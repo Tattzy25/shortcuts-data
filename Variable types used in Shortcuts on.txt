@@ -1,0 +1,146 @@
+Variable types used in Shortcuts on iPhone or iPad
+In the shortcut editor, variables are shown as blue pill-shaped tokens. Many actions already contain default variables. You can modify these variables or add your own variables to customize actions.
+
+There are three types of variables in Shortcuts: Magic Variables, special variables, and manual variables.
+
+Magic Variables
+In every shortcut, each action’s output is available as a Magic Variable. Unlike manual variables (described below), Magic Variables don’t require you to save the output of an action for later use—simply select the output of any action to use it as a variable in any subsequent action. Magic Variables are visually useful as well, displaying the icon of the action from which they’re generated.
+
+Making the variables truly magic, however, is your ability to change the variable type—simply tap a Magic Variable to change its format, and to specify which of its details to use. For more information, see Adjust variables in Shortcuts on iPhone or iPad.
+
+In most cases, using Magic Variables simplifies building shortcuts and is preferable to manually creating variables. For example, if you want to use static text or a number, add the Text action or Number, then recall the Text or Number output later in the shortcut as a Magic Variable.
+
+Special variables
+Special variables are variables that you can add to a text field or to a parameter setting (for example, to replace a parameter setting with the Ask Each Time variable). Special variables are applied from a contextual menu that appears when you tap and hold a text field or parameter control. Some of the more common special variables include the following:
+
+Ask Each Time: Prompts you to enter text in its place when the shortcut is run.
+
+Clipboard: Inserts what you’ve most recently copied at the time the shortcut runs.
+
+Current Date: Inserts today’s date and time, formatted to your preference.
+
+Shortcut Input: Grabs the input that was passed into the beginning of the shortcut (applicable for shortcuts that are set to run in another app).
+
+For more information, see Add a special variable to an action.
+
+Manual variables
+Manual variables allow you to hold a value that might change later (for example, the current time) and add information to an existing variable. For example, you could append the current date to content received as input in the workflow.
+
+Unlike Magic Variables and special variables, you add manual variables using an action: the Set Variable action or the Add to Variable action. Set Variable allows you to set a new variable for the first time or overwrite a previously stored variable. Add to Variable allows you to add multiple pieces of content to the same variable by appending to the variable each time the shortcut runs, storing the data as an ordered list.
+
+Setting variables manually tends to lengthen shortcuts and make them harder to read. In most cases, manual variables are unnecessary—Magic Variables and special variables do much of the same work more concisely. For example, you can replicate most of the Add to Variable functionality by placing variables into a List action and retrieving the variables later.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify, then tap any text field in an action.
+
+Note: Not all actions contain text fields.
+
+The Variables bar and keyboard are displayed.
+
+Tap Select Variable.
+
+The shortcut editor displays an alternate view showing each action’s output as a Magic Variable (blue tokens underneath each action).
+
+Tap the Magic Variable (the blue token under an action) that you want to add to the text field.
+
+The variable is placed inline in the text field (at the original insertion point). This is where the stored data will be placed when the shortcut is run.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify, then do one of the following:
+
+Add a special variable to a text field: Tap a text field to display the Variables bar and keyboard, then tap one of the special variables.
+
+The special variable is placed inline in the text field (at the original insertion point).
+
+Note: You may need to swipe left to see all of the special variables.
+
+Add a special variable to a parameter: Tap and hold a parameter, then choose a special variable from the list.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify.
+
+Add a Set Variable action.
+
+The output of the previous action is stored in the variable.
+
+Tap the Variable Name field and enter a name for your manual variable.
+
+Optional: To change the value of the variable, tap the last parameter and choose the content for the manual variable.
+
+Manual variables should only be used when you need to hold a value that might change or when you need to add to a variable’s value. If you want to use static text or a number, use the Text action or Number action, then recall the Text or Number output later in the shortcut as a Magic Variable.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify.
+
+Do one of the following:
+
+In a text field: Position the cursor in front of the variable in the text field, then tap  in the onscreen keyboard.
+
+In an action’s parameter: Tap the variable token to select it, then tap Clear.
+
+You can replace an action’s parameter (a setting inside an action) with a variable to dynamically switch between the settings of an action while a shortcut is running.
+
+Important: For parameters with on/off switches, use a 1 or 0 to set the button as active or inactive, respectively.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify.
+
+In the shortcut editor, tap any parameter name, then choose a replacement variable from the list that appears.
+
+Note: You may need to tap and hold some parameters to replace them with a variable.
+
+In this example, the Ask Each Time variable replaces the Repeat parameter in the Play Music action.
+
+When the shortcut runs, you’re prompted to choose a Repeat parameter.
+
+
+Adjust variables in Shortcuts on iPhone or iPad
+The variable editor appears at the bottom of the shortcut editor, allowing you to access controls to set the content type, choose which details of the content to extract, rename the variable, or reveal the action that generated the variable.
+
+Shortcuts automatically detects the type of content stored in a variable and uses that content as the variable’s default content type. You can force the variable to change content types.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify.
+
+In the shortcut editor, tap a variable token.
+
+The variable editor appears. The Type row indicates the content type used by the variable. For example, the Contents of Webpage variable displays URL as its variable type.
+
+Tap the Type row and then select a new content type for the variable in the list that appears.
+
+Note: If you choose a custom content type, Shortcuts uses its Content Graph technology to convert the content of the variable to the selected variable type. For example, if you have a variable that stores a URL, you can change its content type from URL to Article. Shortcuts will automatically fetch details about the article at that URL.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify.
+
+In the shortcut editor, tap a variable token.
+
+The variable editor appears. The properties offered by the specific content type are listed below the variable’s title and content type. This list represents all of the available metadata associated with your content, allowing you to choose which property to use as the output of the variable.
+
+For example, an Image variable offers properties such as Width, Height, Date Taken, Location, and Camera Make. Each content type offers its own set of properties.
+
+Each content type has a default property that’s automatically extracted if nothing else is chosen.
+
+Tap a property in the list.
+
+The variable token is updated to indicate your preference.
+
+Tip: You can manually grab properties from any action’s output by using the Get Details actions, such as Get Details of Safari Webpage or Get Details of Images. Browsing these actions is also a helpful way to explore which details you can extract for each content type.
+
+In the Shortcuts app  on your iPhone or iPad, tap  on the shortcut you want to modify.
+
+In the shortcut editor, tap a variable token.
+
+The variable editor appears.
+
+Tap the Variable Name row, then enter the new name for the variable.
+
+Tap .
+
+All instances of the variable are renamed.
+
+
+
+
+
+
+
+
+Once you’ve grasped how to add, place, and adjust variables, you’ll begin to see how variables make your shortcuts much more dynamic. You can reuse content multiple times, easily extract particular details from the content, and place that content anywhere in your shortcut.
+
+Variables let you make shortcuts that are capable of adapting to a variety of situations, adjusting content on the fly while still yielding the results you want.
+
+Tip: If you’re just getting started with variables, it may be helpful to experiment with an existing shortcut that includes variables. Add a shortcut from the Gallery, then reorder the actions or add new variables to see how the shortcut is affected.

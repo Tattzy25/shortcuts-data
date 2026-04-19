@@ -1,0 +1,207 @@
+Using Dictionaries in Shortcuts on iPhone or iPad
+In addition to APIs, dictionaries can also be a useful way to work with structured data in your shortcuts. Use dictionaries in the following ways:
+
+Enter text, numbers, values, dictionaries, or lists into a Dictionary action to manually create a dictionary for use in your shortcuts.
+
+Use the Get Dictionary from Input action to turn text containing JSON or .plist data into a dictionary item.
+
+Create a JSON dictionary without coding it manually by entering all of the values into a Dictionary action and copying the results.
+
+Use the Dictionary Magic Variable to extract a set of values repeatedly throughout a shortcut.
+
+Use a dictionary to make a rich display of data in a Choose from List action, which displays the keys as menu options and the keys’ values as a preview. When you choose a key, the action passes the corresponding value into the next action.
+
+
+
+https://support.apple.com/guide/shortcuts/intro-to-using-json-apd0f2e057df/ios
+
+
+
+Intro to using JSON in Shortcuts on iPhone and iPad
+JSON is a popular data-interchange format used by APIs (application programming interfaces). JSON lets you bundle a large amount of data into one chunk of text and then send it along to another service. All of the data values are given names, referred to as keys, and are combined with special characters like colons (:) and braces ({ and }) to form data objects.
+
+In JSON, your values are structured into two types of data objects: dictionaries and lists.
+
+A dictionary is an unordered collection of values that each have a unique key, together called key/value pairs. In JSON, they look like {key1: value1, key2: value2, key3: value3}, and so on.
+
+A list is simply an ordered collection of values. In JSON, they are comma-separated values surrounded in by brackets and look like [value1, value2, value3], and so on.
+
+In both cases, you can set the values as text, numbers, Booleans (true or false), dictionaries, and lists.
+
+JSON allows you to nest dictionary and list structures however you want. For example, you can nest a dictionary inside a dictionary or nest a list inside a dictionary. This allows you to model almost any structure of data, basic or complex, making JSON a powerful yet simple way to organize values as data objects.
+
+For example, you can represent a person using a dictionary like:
+
+{"first_name": "John", "last_name": "Appleseed", "age": 9}
+
+Or, if you want a list of people, you can put the people dictionaries in a list like:
+
+[{"first_name": "John", "last_name": "Appleseed", "age": 9},
+{"first_name": "Kate", "last_name": "Bell", "age": 10},
+{"first_name": "Anna", "last_name": "Haro", "age": 11}]
+Note: For more information about the semantics of JSON, visit http://www.json.org.
+
+
+
+
+
+
+
+Parsing JSON in Shortcuts from an API request
+If you look at the Typicode API response, you can see that there’s a lot of data stored in JSON. While it’s not easy to read at first, over time you’ll start to recognize the structures in JSON data, as well as how to identify dictionaries, lists, keys, and values. Often, developers include a nicely formatted version of the JSON data that their API will return, so look for that in their documentation. Additionally, it’s helpful to check your work using services like the online JSON Editor.
+
+Note that the Typicode API Response is a list. The list contains objects. The objects contain keys like id, name, username, address, and more. Some of these keys, such as phone and name, simply contain a number or text value, but others, such as company, have a dictionary value.
+
+The address dictionary contains some keys with values that are simple text, such as street, and other keys, such as geo, that are themselves dictionaries containing multiple values (lat and lng).
+
+
+
+
+
+
+
+Handling lists in Shortcuts on iPhone or iPad
+This section discusses using the data returned by the Typicode API (in the previous topic) with the Get Item from List and Repeat with Each actions. The Get Item from List action allows a shortcut to act on a specific item from a list. The Repeat with Each action allows a shortcut to act on every item in a list, one after another.
+
+Before you process all items in a list, you may want to test your actions on a single item. You can pass a list to an action and Shortcuts will ask which item you want to process. You can also choose a specific item, by adding the Get Item from List action, thereby creating a testing environment similar to your final workflow.
+
+get vale for a single item in a list 
+
+
+In the Shortcuts app  on your iPhone or iPad, add a Get Item from List action after the Get Contents of URL action.
+
+The action will automatically take the output from the previous action.
+
+Add a Get Dictionary Value action.
+
+This will get the value of a key.
+
+Set the key to name.
+
+Tap  to run the shortcut.
+
+Shortcuts displays the value of name for the first item.
+
+
+
+get values for all the items in the list 
+
+
+In the Shortcuts app  on your iPhone or iPad, add a Repeat with Each action after the Get Contents of URL action.
+
+The action will automatically take the output from the previous action.
+
+Add a Get Dictionary Value action before the End Repeat action.
+
+This will get the value of a key.
+
+Set the key to name.
+
+Add a Text action after the Get Dictionary Value action. Add the Repeat Index and Dictionary Value variables to the Text action.
+
+Add an Alert action after the End Repeat action.
+
+Set the alert to only show the Repeat Results variable.
+
+Tap  to run the shortcut.
+
+Shortcuts displays the End Repeat variable, a combination of all the values passed during the loop.
+
+
+
+
+
+
+Handling dictionaries using the Get Dictionary Value action in Shortcuts on iPhone or iPad
+To get the value for a particular key in a dictionary, you can use the Get Dictionary Value action and specify the name of the key. To get an object’s phone value, add the Get Dictionary Value action and set it to phone.
+
+The latitude and longitude for each object is stored in address as a dictionary called geo, as shown in the screenshot below. Using dot notation, you can access data nested multiple levels deep in a dictionary.
+
+For information on working with multiple items in a dictionary, see Handling lists in Shortcuts on iPhone or iPad.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Create contacts from data in Shortcuts on iPhone or iPad
+You can use data from an API to create calendar events, contacts, notes, and more. This example demonstrates how to create contacts from the Typicode API. Creating contacts using the Add to Contacts action requires a first and last name. You will need to use the Split Text action to separate the user’s names in the API data.
+
+
+SPLIT TEXT INTO A LIST
+
+In the Shortcuts app  on your iPhone or iPad, add a Repeat with Each action after the Get Contents of URL action.
+
+Add a Get Dictionary Value action inside the Repeat with Each action, then set the key to name.
+
+Add a Split Text action after the Get Diction Value action, then set the input to the Dictionary Value and the delimiter to Spaces.
+
+The Split Text action will create a list of items based on the delimiter. In this case, the contact’s first name is the first item in the list and their surname is the last item in the list.
+
+Add two Get Item from List actions. Set the first action to get the First Item and the second action to get the Last Item. For both actions use a magic variable of the output of the Split Text action.
+
+
+
+
+CREATE A CONTACT
+
+In the Shortcuts app  on your iPhone or iPad, add a Get Dictionary Value action after the Split Text actions, then set the key to phone and the Dictionary to the Repeat Item.
+
+Add an Add New Contact action after the last Get Dictionary Value action.
+
+At this point you have the following actions:
+
+URL
+
+Get Contents of URL
+
+Repeat with Each
+
+Get Value for name in Repeat Item
+
+Split Dictionary Value by Spaces
+
+Get First Item from Split Text
+
+Get Last Item from Split Text
+
+Get Value for phone in Repeat Item
+
+Add Contact
+
+End Repeat
+
+In the Add Contact action, set the First Name to the Magic Variable of the first Split Text action and the Last Name to the Magic Variable of the second Split Text action.
+
+From the Show More menu, set Phone Number to the Magic Variable of the Get Value for phone action.
+
+Turn off Show Compose Sheet.
+
+Tap  to run the shortcut and create contacts from the API.
+
+WARNING: Running this shortcut will create contacts on your device. Add a note to the contacts to make removing them easier.
+
+
+
+
+API limitations in Shortcuts on iPhone or iPad
+There are a few limitations when working with APIs in Shortcuts:
+
+OAuth: OAuth 2, a system of authentication that requires a user to manually enter their username and password on a login page, is currently not supported.
+
+Various endpoints: APIs often have a variety of endpoints that you can use to request different types of data. Working with some APIs may require a series of API calls, first to retrieve current existing data, and then later to add, update, or delete more data.
+
+Rate limiting: Many APIs have limitations on how often you can make requests. These restrictions are aimed at limiting abuse of an API service in case someone makes thousands or millions of requests programmatically. API services can be limited by hour, day, or month, or may require you to pay for API access after exceeding these limits.
+
+Note: Usage of any web APIs in Shortcuts is subject to any terms and conditions of that service.
+
+Using Repeat actions to make a large number of requests in a short period of time may lead to usage overages. If you do reach a usage limit, you may need to wait until your service is restored and/or batch your processes to perform a limited amount of operations at a time.

@@ -1,0 +1,51 @@
+Intro to using prompts in a shortcut on iPhone or iPad
+If you want to display or enter information while your shortcut is running, use the Ask for Input, Show Alert, or Show Notification action, or use an Ask Each Time variable.
+
+Using actions and variables in this way lets you create shortcuts that are more dynamic—you can set up a structure for what occurs in your shortcut, but you don’t need to fill in all of the information as you build the shortcut. Instead, you can leave certain options to be decided at runtime.
+
+For example, you can create a shortcut that asks questions about your day and enters the answers in a journal. Or, you can create a more complicated shortcut with prompts that fill out each portion of an email template, combine all of the portions, then send the email.
+
+Use the Ask for Input action in a shortcut on iPhone or iPad
+Ask for Input is a powerful action that lets you enter information at the time your shortcut is run. The action presents a dialog that asks a question. When you enter the answer and tap Done, the data is passed into the next action or is stored as a Magic Variable to be retrieved later.
+
+Ask for Input supports the entry of words, dates, or numbers, and the keyboard adapts to each input type. Additionally, Ask for Input allows you to specify a default value that prefills the dialog. When you run the shortcut, you can adjust the prefilled information.
+
+The Ask for Input action works well with “logging” shortcuts, such as shortcuts that log health data or create journal entries.
+
+Tip: Use an Ask for Input action that’s set to Number to quickly enter numbers in the Shortcuts widget or on your Apple Watch with the numeric keypad.
+
+
+Use the Ask Each Time variable in a shortcut on iPhone or iPad
+The Ask Each Time variable allows you to adjust the parameters of an action at runtime. Using the Ask Each Time variable, you can wait to decide how an action should operate until the shortcut is run.
+
+As your shortcut runs, each action is completed until the shortcut reaches an action that contains an Ask Each Time variable. At that point, the shortcut pauses, prompting you to update the action’s parameters. Once you select Done, the shortcut continues its run.
+
+Using the Ask Each Time variable on a parameter can be helpful for adjusting options on the fly, such as the Value in the Log Health Sample action.
+
+Use the Ask for Input action in a shortcut on iPhone or iPad
+Ask for Input is a powerful action that lets you enter information at the time your shortcut is run. The action presents a dialog that asks a question. When you enter the answer and tap Done, the data is passed into the next action or is stored as a Magic Variable to be retrieved later.
+
+Ask for Input supports the entry of words, dates, or numbers, and the keyboard adapts to each input type. Additionally, Ask for Input allows you to specify a default value that prefills the dialog. When you run the shortcut, you can adjust the prefilled information.
+
+The Ask for Input action works well with “logging” shortcuts, such as shortcuts that log health data or create journal entries.
+
+Tip: Use an Ask for Input action that’s set to Number to quickly enter numbers in the Shortcuts widget or on your Apple Watch with the numeric keypad.
+
+
+Use the Show Alert action in a shortcut on iPhone or iPad
+The Show Alert action presents an arbitrary dialog at runtime. The dialog contains a title, a description, a Done button (to continue the shortcut run), and an optional Cancel button (to stop the shortcut run). Use Show Alert to share information with the user, provide warning messages, pause the shortcut at a specific point, and so on.
+
+Show Alert is especially useful for displaying information in the Shortcuts widget or on Apple Watch. For example, you can create a shortcut that determines sunrise and sunset times and displays an alert that includes a summary.
+
+You can also use the Show Alert action to debug shortcuts when you’re not getting your intended shortcut result. By passing content into Show Alert, you can preview the output of the previous action at a certain point in a shortcut, then cancel the shortcut, if necessary.
+
+Use the Show Notification action in a shortcut on iPhone or iPad
+The Show Notification action creates a system notification. Show Notification runs instantly and continues to the next action (unlike the Show Alert action, which pauses the shortcut).
+
+Media that’s passed into the notification is displayed in a rich preview, such as an image or a Maps location.
+
+When the Current Track shortcut (shown above) is run, the title, artist, album name, and album art of the currently playing artist are displayed in a notification.
+
+Note: To display album artwork in the notification, the song or album must be added to your music library.
+
+

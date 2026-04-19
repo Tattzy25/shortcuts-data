@@ -1,0 +1,89 @@
+What’s an API?
+An API, or application programming interface, is used to pass data back and forth between software apps in a formalized way. Many services offer public APIs that allow anyone to send and receive content from the service. APIs that work over the internet using http:// URLs are referred to as web APIs. On the web, you send a request to an API to get and post information.
+
+All of your favorite apps that connect to the internet are powered by APIs. For example, social media apps use APIs to let you view and publish posts from their mobile apps. When you refresh the feed, the app makes an API request to fetch all of the posts. When you “like” a post, the app makes an API request to post that data.
+
+With the ability to make API requests in Shortcuts, you can go beyond the data that’s locally available on your device and make shortcuts that interact with any web service that has a public API. You can build custom shortcuts to gather a large amount of data and display it however you want, or even send data back into the API and update the web service—if it’s possible in an API, it’s possible in the Shortcuts app.
+
+
+
+
+Request your first API in Shortcuts on iPhone
+or iPad
+To request your first API, you create the URL that points at the API "endpoint" that you want to talk to, and
+then pass that URL to the Get Contents of URL action. When the shortcut is run, this action makes the API
+request.
+
+Build the API request
+
+Typicode's endpoint requires a URL request to be formatted this way:
+
+https://jsonplaceholder.typicode.com/[RESOURCE]
+
+The text in brackets is the resource you would like to access. Typicode provides many different examples
+for testing requests. This example will be using https://jsonplaceholder.typicode.com/users to
+request a list of users.
+
+. In the Shortcuts app
+
+The users request will return a list of users.
+
+You can narrow your search by specifying a specific user by the id:
+https://jsonplaceholder.typicode.com/users/6. This will return the user whose id is 6.
+
+Most APIs allow for queries using the following format:
+https://jsonplaceholder.typicode.com/users?username=Bret. The "?" starts the query,
+which searches for items using key/value pairs. In this example, the query ?username=Bret searches
+for a user whose username is Bret.
+
+Check your API's documentation for supported searches and queries.
+
+×
+
+on your iPhone or iPad, add the request to the URL.
+
+
+
+X
+
+1. In the Shortcuts app
+
+Perform the API request with the Get Contents of URL action
+on your iPhone or iPad, tap Show More in the Get Contents of URL action.
+
+The following options for the types of API requests you can make become available:
+
+. GET allows you to retrieve data.
+
+. POST allows you to create new data.
+
+· PUT allows you to update data by replacing it.
+
+. PATCH allows you to update data by modifying it.
+
+. DELETE allows you to remove an object specified in the URL request.
+
+2. For this example, use a GET request to retrieve data from the Typicode API.
+
+Now that the URL action has your request and the Get Contents of URL action is set up to GET data,
+you're ready to make the API request.
+
+Note: When the Get Contents of URL action is switched to POST, PUT, or PATCH, a new parameter
+called Request Body is added. Request Body allows you to send JSON, a Form, or a File to the API as
+part of your request. This lets you enter new data manually or by using variables so you can send the
+data to the API for creating, replacing, or modifying an entry.
+
+3. To test the shortcut, tap
+
+Upon first look, the API appears to return a mess of text. This data is encoded in JSON, which stands
+for JavaScript Object Notation.
+
+
+
+
+Intro to web APIs in Shortcuts on iPhone or iPad
+You can take your shortcuts to another level by taking advantage of the power of web APIs (application programming interfaces).
+
+Although most Shortcuts actions fill potential gaps between apps, you may find a gap between one of your apps and the web service that powers that app. For example, you may want to retrieve and work with more raw data than an app discloses. Or you may want to automate saving or posting of information to a service (or perhaps a service doesn’t offer a mobile app but does offer an API). In such cases (and many more), you can use Shortcuts to perform an API request.
+
+The following two sections, “Get started with web APIs” and “Work with JSON,” discuss obtaining and modifying a Typicode API to build a shortcut that creates contacts from an API request.

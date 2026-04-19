@@ -1,0 +1,2364 @@
+The Master Apple Shortcuts and Actions Directory
+Based on the extensive new source data provided, here is the comprehensive master data table detailing every single Apple Shortcuts action and custom shortcut mentioned.
+To make this massive directory seamless to navigate, I have categorized them by their primary App, Platform, or System function and labeled whether they are a native "Action" (a building block) or a "Shortcut" (a ready-to-use workflow).
+The Comprehensive Shortcuts & Actions Database
+Category / App
+Type
+Name
+Description
+🤖 AI & Chatbots
+Shortcut
+Activate ChatGPT launcher
+Uses AppleScript to press Option + Space for ChatGPT's Mac launcher.
+🤖 AI & Chatbots
+Shortcut
+Ask ChatGPT-4
+Prompts for a query and asks ChatGPT using GPT-4, copying the response.
+🤖 AI & Chatbots
+Shortcut
+Brainstorm with Gemini
+Generates fresh ideas for parties, gifts, businesses, and more.
+🤖 AI & Chatbots
+Shortcut
+Capture ChatGPT response
+Asks for a GPT-4 prompt, then saves prompt/response into a Bear note.
+🤖 AI & Chatbots
+Shortcut
+Chat with GPT-4
+Starts a continuous conversation with ChatGPT-4.
+🤖 AI & Chatbots
+Shortcut
+Code with Gemini
+Helps build coding projects and learn programming skills.
+🤖 AI & Chatbots
+Shortcut
+Create a gem for Gemini
+Template shortcut for creating a custom persona/gem.
+🤖 AI & Chatbots
+Shortcut
+Create an AI with Meta AI Studio
+Opens the page to craft a specific voice/bot with capabilities.
+🤖 AI & Chatbots
+Shortcut
+Create media with Meta AI
+Opens the Create tab to generate or view images and videos.
+🤖 AI & Chatbots
+Shortcut
+Edit my Perplexity profile
+Opens the profile settings to give Perplexity custom instructions.
+🤖 AI & Chatbots
+Shortcut
+Learn about Gemini 3 Pro
+Information module regarding Google's advanced reasoning model.
+🤖 AI & Chatbots
+Shortcut
+Make ChatGPT full-screen
+Forces ChatGPT for Mac into full-screen via AppleScript.
+🤖 AI & Chatbots
+Shortcut
+New chat with Meta AI
+Opens a new chat with the keyboard automatically focused.
+🤖 AI & Chatbots
+Shortcut
+Open a gem in Gemini
+Menu of pre-filled gems (Brainstormer, Coding Partner, etc.).
+🤖 AI & Chatbots
+Shortcut
+Open ChatGPT in single-thread mode
+Resizes the Mac window to 400x658 for a clean single-chat view.
+🤖 AI & Chatbots
+Shortcut
+Open ChatGPT settings
+Uses AppleScript to open the Mac app's preference pane.
+🤖 AI & Chatbots
+Shortcut
+Open Gemini camera
+Activates the device camera for Google AI visual analysis.
+🤖 AI & Chatbots
+Shortcut
+Open Gemini mic
+Activates the microphone to speak a prompt to Gemini.
+🤖 AI & Chatbots
+Shortcut
+Open Meta AI
+Opens the main URL to ask questions or browse Vibes.
+🤖 AI & Chatbots
+Shortcut
+Open my Spaces in Perplexity
+Opens the collaborative research hubs in Perplexity.
+🤖 AI & Chatbots
+Shortcut
+Open new chat (ChatGPT)
+Uses Command + N via AppleScript to create a standard chat.
+🤖 AI & Chatbots
+Shortcut
+Open new temporary chat
+Uses Command + Shift + N to create an unsaved ChatGPT session.
+🤖 AI & Chatbots
+Shortcut
+Open Perplexity Discover
+Opens the curated stories and summaries page.
+🤖 AI & Chatbots
+Shortcut
+Open the AI Image Generator from Meta AI
+Tools to create, restyle, animate, or analyze images.
+🤖 AI & Chatbots
+Shortcut
+Open the AI Video Generator from Meta AI
+Tools to create custom animations, remix, and extend videos.
+🤖 AI & Chatbots
+Shortcut
+Open the Perplexity discord
+Opens the community Discord server.
+🤖 AI & Chatbots
+Shortcut
+Open Vibes from Meta AI
+Browse and watch AI creations from others.
+🤖 AI & Chatbots
+Shortcut
+Rewrite with ChatGPT
+Asks for a preferred style and uses GPT-4 to rewrite text.
+🤖 AI & Chatbots
+Shortcut
+Search for chats with Gemini
+Opens search with keyboard focus and shows recent chats.
+🤖 AI & Chatbots
+Shortcut
+Set up ChatGPT
+Opens the Mac app, resizes it, and docks it to the middle-left.
+🤖 AI & Chatbots
+Shortcut
+Share file with Gemini
+Opens the file picker to attach PDFs/documents to a prompt.
+🤖 AI & Chatbots
+Shortcut
+Show demos from Meta AI
+Explores the latest AI experiments from Meta.
+🤖 AI & Chatbots
+Shortcut
+Show Meta AI Studio
+Opens the studio to interact with or build AI characters.
+🤖 AI & Chatbots
+Shortcut
+Show my activity in Gemini
+Shows the 72-hour chat history or activity settings.
+🤖 AI & Chatbots
+Shortcut
+Show my AIs in Meta AI Studio
+Manage the custom AI bots you have built.
+🤖 AI & Chatbots
+Shortcut
+Show my instructions for Gemini
+View or add personal info/preferences for Gemini to remember.
+🤖 AI & Chatbots
+Shortcut
+Show my notifications from Meta AI
+View interactions on your AI creations.
+🤖 AI & Chatbots
+Shortcut
+Show my profile on Meta AI
+Prompts for username and opens your specific Meta AI profile.
+🤖 AI & Chatbots
+Shortcut
+Show my subscription for Gemini
+Checks Google AI Pro / Ultra subscription details.
+🤖 AI & Chatbots
+Shortcut
+SiriGPT
+Talk to ChatGPT using the OpenAI API natively.
+🤖 AI & Chatbots
+Shortcut
+Spell check with ChatGPT
+Feeds input to GPT-3.5 and returns only the corrected spelling.
+🤖 AI & Chatbots
+Shortcut
+Start conversation with ChatGPT-4o
+Starts continuous voice/text chat with GPT-4o.
+🤖 AI & Chatbots
+Shortcut
+Start new convo with ChatGPT
+Prompts you to pick a model before starting the chat.
+🤖 AI & Chatbots
+Shortcut
+Start voice chat
+Opens ChatGPT directly into hands-free voice mode.
+🤖 AI & Chatbots
+Shortcut
+Summarize with ChatGPT
+Feeds text to GPT-4 to return only a summary.
+🤖 AI & Chatbots
+Shortcut
+Talk Live with Gemini
+Opens voice mode to start speaking prompts.
+🤖 AI & Chatbots
+Shortcut
+Talk with Meta AI
+Activates Meta AI voice mode on your device.
+🤖 AI & Chatbots
+Shortcut
+Toggle ChatGPT sidebar
+Uses Command + S to toggle the Mac sidebar.
+🤖 AI & Chatbots
+Shortcut
+Try Gemini in Google AI Studio
+Developer portal for building with the Gemini API.
+🤖 AI & Chatbots
+Shortcut
+Try Gemini in Vertex AI
+Custom machine learning model training portal.
+🤖 AI & Chatbots
+Shortcut
+Type Gemini prompt
+Opens chat with keyboard immediately activated.
+🤖 AI & Chatbots
+Shortcut
+Upload File in Perplexity
+Simulates CMD+Shift+U to upload via Finder.
+🤖 AI & Chatbots
+Shortcut
+View Gemini in the Model Garden
+Access the agentic/multimodal tools in the developer garden.
+🤖 AI & Chatbots
+Shortcut
+Voice Dictation in Perplexity
+Simulates CMD+Shift+D for hands-free querying.
+📦 Amazon Ecosystem
+Shortcut
+Buy Again on Amazon
+Opens the reorder/Subscribe & Save section.
+📦 Amazon Ecosystem
+Shortcut
+Launch Amazon to Search
+Opens the app directly into the search field with keyboard up.
+📦 Amazon Ecosystem
+Shortcut
+Manage Amazon digital preferences
+Edits account-level digital preferences.
+📦 Amazon Ecosystem
+Shortcut
+Open Amazon Customer Service portal
+Gets help with recent items or searches the library.
+📦 Amazon Ecosystem
+Shortcut
+Open Amazon Moves and Shakers
+Shows the biggest sales rank gainers in 24 hours.
+📦 Amazon Ecosystem
+Shortcut
+Open Amazon New Releases
+Shows best-selling new and future releases.
+📦 Amazon Ecosystem
+Shortcut
+Open Browsing History on Amazon
+View recently viewed items.
+📦 Amazon Ecosystem
+Shortcut
+Open my Amazon cart
+Opens cart to check subtotal and saved items.
+📦 Amazon Ecosystem
+Shortcut
+Open my Amazon orders
+Track packages, past deliveries, or start returns.
+📦 Amazon Ecosystem
+Shortcut
+Open Subscribe and Save
+Setup repeat purchase subscriptions.
+📦 Amazon Ecosystem
+Shortcut
+Open Today’s Deals on Amazon
+Opens the daily discounted items page.
+📦 Amazon Ecosystem
+Shortcut
+Order Amazon Basics
+Opens the portal for Amazon's first-party products.
+📦 Amazon Ecosystem
+Shortcut
+Show Amazon Fresh
+Opens local grocery delivery.
+📦 Amazon Ecosystem
+Shortcut
+Show Amazon Lens
+Opens the camera to scan barcodes for pantry/health goods.
+📦 Amazon Ecosystem
+Shortcut
+Show Amazon Pharmacy
+Access prescription features.
+📦 Amazon Ecosystem
+Shortcut
+Show my Amazon account
+Main dashboard for orders, security, and details.
+📦 Amazon Ecosystem
+Shortcut
+Show Whole Foods on Amazon
+Order food from the local Whole Foods market.
+🎵 Apple Music & Replay
+Action
+Get Details of Music
+Extracts metadata (genre, play count, explicit, etc.).
+🎵 Apple Music & Replay
+Action
+Play Music
+Plays the currently playing item.
+🎵 Apple Music & Replay
+Action
+Select Music
+Prompts to select music from the local library.
+🎵 Apple Music & Replay
+Shortcut
+Balanced Noise
+Sets background sounds to Balanced Noise.
+🎵 Apple Music & Replay
+Shortcut
+Clear listening history filter
+Removes the "Use Listening History" Focus filter.
+🎵 Apple Music & Replay
+Shortcut
+Disable listening history
+Turns off history tracking via Focus modes to hide kids music.
+🎵 Apple Music & Replay
+Shortcut
+Enable listening history
+Turns history tracking ON via Focus filters.
+🎵 Apple Music & Replay
+Shortcut
+Explore Apple Music hosts
+Opens deep links to host curator pages.
+🎵 Apple Music & Replay
+Shortcut
+Open Apple Music Essentials
+Plays top tracks across a specific artist's discography.
+🎵 Apple Music & Replay
+Shortcut
+Open Apple Music Radio artists
+Opens Apple Music 1 curator pages.
+🎵 Apple Music & Replay
+Shortcut
+Open Apple Music TV
+Starts the 24/7 music video livestream.
+🎵 Apple Music & Replay
+Shortcut
+Open EDC live sets
+Opens the editor page for EDC live festival sets.
+🎵 Apple Music & Replay
+Shortcut
+Open Genre pages
+Deep links into specific Apple Music genres.
+🎵 Apple Music & Replay
+Shortcut
+Open the Boiler Room
+Opens underground dance music sets with webcams.
+🎵 Apple Music & Replay
+Shortcut
+Play Apple Music Hits
+Opens the station for top tracks (not AM1).
+🎵 Apple Music & Replay
+Shortcut
+Play my radio station
+Plays the algorithmic personal station.
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2015
+Plays the 2015 playlist (Dreams, Let It Happen).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2016
+Plays the 2016 playlist (Burn the Witch, Bored to Death).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2017
+Plays the 2017 playlist (Cash Machine).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2018
+Plays the 2018 playlist ('Til Its Over).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2023
+Plays the 2023 playlist (Fred Again, Mall Rat).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2024
+Plays the 2024 playlist (Dance tracks).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay 2025
+Plays the 2025 playlist (Dance, Hip-Hop).
+🎵 Apple Music & Replay
+Shortcut
+Play my Replay All Time playlist
+Shuffles the curated all-time top tracks playlist.
+🎵 Apple Music & Replay
+Shortcut
+Share my Apple Music profile
+Shares the public URL to your Apple Music profile.
+🎵 Apple Music & Replay
+Shortcut
+Show Apple Music Replay
+Opens the web visualizer for the past year's listening habits.
+🎵 Apple Music & Replay
+Shortcut
+Stream Sounds
+Toggles background sounds to Stream noises.
+🎵 Apple Music & Replay
+Shortcut
+Toggle listening history
+Swaps the Focus filter tracking state on the fly.
+📺 Apple TV & Entertainment
+Action
+Launch Screen Saver
+Triggers the screensaver on Apple TV.
+📺 Apple TV & Entertainment
+Action
+Open App on Apple TV
+Launches a specific app remotely.
+📺 Apple TV & Entertainment
+Action
+Play/Pause Apple TV
+Toggles media playback.
+📺 Apple TV & Entertainment
+Action
+Show Remote Control
+Opens the software remote in iOS Control Center.
+📺 Apple TV & Entertainment
+Action
+Skip Content on Apple TV
+Skips media forward or backward.
+📺 Apple TV & Entertainment
+Action
+Switch to Light/Dark Mode
+Changes the tvOS interface theme.
+📺 Apple TV & Entertainment
+Action
+Switch User Account
+Changes the active tvOS profile.
+📺 Apple TV & Entertainment
+Action
+Toggle Captions on Apple TV
+Turns subtitles on/off.
+📺 Apple TV & Entertainment
+Action
+Toggle Reduce Loud Sounds
+Normalizes loud action scenes.
+📺 Apple TV & Entertainment
+Action
+Wake Apple TV
+Turns the box on.
+📺 Apple TV & Entertainment
+Shortcut
+Add to my TV watchlist
+Scrapes Marketing Toolbox to add shows/movies to Up Next.
+📺 Apple TV & Entertainment
+Shortcut
+Browse the TV Store
+Opens categories and curated "rooms" in the TV app Store.
+📺 Apple TV & Entertainment
+Shortcut
+Edit Disney Plus profiles
+Opens the profile selection/editing page.
+📺 Apple TV & Entertainment
+Shortcut
+Open 2-hour movies on Netflix
+Filters Netflix tab for feature-length films.
+📺 Apple TV & Entertainment
+Shortcut
+Open App Store TV
+Opens the App Store on the Apple TV.
+📺 Apple TV & Entertainment
+Shortcut
+Open Apple TV settings
+Opens the tvOS Settings app.
+📺 Apple TV & Entertainment
+Shortcut
+Open Apple TV+
+Opens the subscription tab in the TV app.
+📺 Apple TV & Entertainment
+Shortcut
+Open Criterion TV
+Opens the Criterion Collection app.
+📺 Apple TV & Entertainment
+Shortcut
+Open Disney on Disney Plus
+Filters to Walt Disney Animation Studios content.
+📺 Apple TV & Entertainment
+Shortcut
+Open Disney Plus series
+Opens the TV shows tab.
+📺 Apple TV & Entertainment
+Shortcut
+Open Disney Plus watchlist
+Shows saved movies and series.
+📺 Apple TV & Entertainment
+Shortcut
+Open Fireplace TV
+Opens the Winter Fireplace ambient app.
+📺 Apple TV & Entertainment
+Shortcut
+Open from Apple TV Plus
+Menu for Home, Shows, Movies, and Upcoming.
+📺 Apple TV & Entertainment
+Shortcut
+Open into the TV app
+Menu to jump to Search, Sports, Library, etc.
+📺 Apple TV & Entertainment
+Shortcut
+Open Letterboxd TV
+Opens Letterboxd on the TV and shows the software remote.
+📺 Apple TV & Entertainment
+Shortcut
+Open MasterClass TV
+Opens the MasterClass tvOS app.
+📺 Apple TV & Entertainment
+Shortcut
+Open Nat Geo on Disney Plus
+Shows animals, space, and history content.
+📺 Apple TV & Entertainment
+Shortcut
+Open Netflix shows
+Deep links into the TV tab on Netflix.
+📺 Apple TV & Entertainment
+Shortcut
+Open Play TV
+Opens the YouTube "Save for Later" companion app.
+📺 Apple TV & Entertainment
+Shortcut
+Open Plex TV
+Opens the Plex media server app.
+📺 Apple TV & Entertainment
+Shortcut
+Open Portland Timbers TV
+Opens the MLS team portal.
+📺 Apple TV & Entertainment
+Shortcut
+Open Prime TV
+Opens Amazon Prime Video.
+📺 Apple TV & Entertainment
+Shortcut
+Open sports in the TV app
+Opens MLB, MLS Season Pass, or home team pages.
+📺 Apple TV & Entertainment
+Shortcut
+Open the Netflix ID Bible
+Opens the "Only in Netflix" page.
+📺 Apple TV & Entertainment
+Shortcut
+Open the TV Clock
+Opens a large flip-style clock app on the TV.
+📺 Apple TV & Entertainment
+Shortcut
+Open Twitch TV
+Opens Twitch and presents the remote to select a channel.
+📺 Apple TV & Entertainment
+Shortcut
+Open Unsplash TV
+Opens the photo gallery app on the big screen.
+📺 Apple TV & Entertainment
+Shortcut
+Open VSCO TV
+Displays abstract photo galleries on the TV.
+📺 Apple TV & Entertainment
+Shortcut
+Pause the TV
+Pauses playback on a specified Apple TV.
+📺 Apple TV & Entertainment
+Shortcut
+Play Sonic on the TV
+Launches the Sonic game on tvOS.
+📺 Apple TV & Entertainment
+Shortcut
+Resume on the TV
+Resumes paused media.
+📺 Apple TV & Entertainment
+Shortcut
+Search the Apple TV Store
+Queries iTunes and opens the result in the TV app.
+📺 Apple TV & Entertainment
+Shortcut
+Show Regal movies
+Shows current/upcoming films for Regal Cinemas.
+📺 Apple TV & Entertainment
+Shortcut
+Show the remote
+Activates the iOS Control Center remote UI.
+📺 Apple TV & Entertainment
+Shortcut
+Switch to my profile
+Sets tvOS to user profile, adjusts theme, and toggles audio.
+📺 Apple TV & Entertainment
+Shortcut
+Turn on the screensaver
+Wakes the TV and immediately activates the aerial screensaver.
+📺 Apple TV & Entertainment
+Shortcut
+Turn the TV off
+Sleeps the Apple TV (and HDMI-CEC connected screens).
+📺 Apple TV & Entertainment
+Shortcut
+Turn the TV on
+Wakes the Apple TV.
+📺 Apple TV & Entertainment
+Shortcut
+Watch For All Mankind
+Opens the Ronald D. Moore sci-fi series.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Godzilla
+Opens the Godzilla universe / Monarch series.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Harry Potter
+Menu to open any of the 8 films.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Lord of the Rings
+Menu to open the 6 Tolkien films.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Mission Impossible
+Menu to open the 7 spy films.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Parks and Rec
+Opens the comedy series.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Silo
+Opens the dystopian Apple TV+ series.
+📺 Apple TV & Entertainment
+Shortcut
+Watch Ted Lasso
+Opens the Jason Sudeikis soccer comedy.
+⚙️ Device & System Control
+Action
+Dismiss Siri and Continue
+Switches out of the Siri UI to the Shortcuts app natively.
+⚙️ Device & System Control
+Action
+Go to Home Screen
+Navigates to the iOS Home Screen.
+⚙️ Device & System Control
+Action
+Set Airplane Mode
+Toggles Airplane Mode.
+⚙️ Device & System Control
+Action
+Set Background Sounds
+Changes the specific ambient noise playing.
+⚙️ Device & System Control
+Action
+Set Background Sounds Volume
+Adjusts ambient noise volume.
+⚙️ Device & System Control
+Action
+Set Bluetooth
+Toggles Bluetooth radios.
+⚙️ Device & System Control
+Action
+Set Classic Invert
+Reverses display colors entirely.
+⚙️ Device & System Control
+Action
+Set Mobile Data
+Toggles Cellular Data.
+⚙️ Device & System Control
+Action
+Set Smart Invert
+Reverses colors (except for images/media).
+⚙️ Device & System Control
+Action
+Set Wi-Fi
+Toggles Wi-Fi.
+⚙️ Device & System Control
+Action
+Split Screen Apps
+Opens two apps simultaneously in iPadOS split view.
+⚙️ Device & System Control
+Action
+Start Guided Access
+Locks the iOS device to a single application.
+⚙️ Device & System Control
+Action
+Start Speak Screen
+Uses accessibility tools to read the screen out loud.
+⚙️ Device & System Control
+Action
+Vibrate Device
+Generates haptic feedback.
+⚙️ Device & System Control
+Shortcut
+AirPlay to the Mac
+Sets the current audio destination to a macOS computer.
+⚙️ Device & System Control
+Shortcut
+Change playback destination
+Menu to swap AirPlay output to any speaker.
+⚙️ Device & System Control
+Shortcut
+Check battery level
+Checks charge status and percentage.
+⚙️ Device & System Control
+Shortcut
+Clear the stage
+Activates Stage Manager but hides the Dock and Recent Apps.
+⚙️ Device & System Control
+Shortcut
+Go to Home Screen
+Dismisses apps/Control Center to go home immediately.
+⚙️ Device & System Control
+Shortcut
+Hide Control Center
+Dismisses the CC overlay.
+⚙️ Device & System Control
+Shortcut
+Hide recent apps
+Activates Stage Manager with the side-apps disabled.
+⚙️ Device & System Control
+Shortcut
+Hide the Dock
+Activates Stage Manager with the bottom dock disabled.
+⚙️ Device & System Control
+Shortcut
+High alert
+Turns off DND, maxes volume/brightness, enables Sound Recognition.
+⚙️ Device & System Control
+Shortcut
+Lock The Screen
+Locks the device requiring FaceID/Password to enter.
+⚙️ Device & System Control
+Shortcut
+Log out
+Uses AppleScript (⌥+⇧+⌘+Q) to log out of macOS.
+⚙️ Device & System Control
+Shortcut
+Mute Switch
+Drops volume to 0%, or raises it to 35% if already muted.
+⚙️ Device & System Control
+Shortcut
+Open Action Button settings
+Opens Settings to remap the iPhone 15 Pro button.
+⚙️ Device & System Control
+Shortcut
+Open Date and Time preferences
+Changes 12/24hr time and timezone settings.
+⚙️ Device & System Control
+Shortcut
+Open Display and Text Size preferences
+Adjusts Bold Text, Contrast, Smart Invert, and Auto-Brightness.
+⚙️ Device & System Control
+Shortcut
+Open Hearing Devices preferences
+Pairs Made for iPhone hearing aids and processors.
+⚙️ Device & System Control
+Shortcut
+Open Personal Voice preferences
+Settings to create or share an AI clone of your voice.
+⚙️ Device & System Control
+Shortcut
+Open Sounds settings
+Deep links to Sounds and Haptics.
+⚙️ Device & System Control
+Shortcut
+Open Trackpad preferences
+Edits tracking speed/click intensity (or Pointer on iOS).
+⚙️ Device & System Control
+Shortcut
+Open Voice Control preferences
+Settings to navigate the OS via speech.
+⚙️ Device & System Control
+Shortcut
+Paste to my Mac
+Sends clipboard text over SSH to a desktop Mac.
+⚙️ Device & System Control
+Shortcut
+Play everywhere
+Groups all available AirPlay destinations into one.
+⚙️ Device & System Control
+Shortcut
+Reset connections
+Cycles Wi-Fi, Bluetooth, and Cellular off and on.
+⚙️ Device & System Control
+Shortcut
+Screen saver
+Triggers macOS screensavers (Landscape, Cityscape, etc.).
+⚙️ Device & System Control
+Shortcut
+Set Always On Display
+Toggles the ambient screen mode on iPhone 14/15 Pro.
+⚙️ Device & System Control
+Shortcut
+Set default device settings
+Standardizes appearance, True Tone, brightness, and volume.
+⚙️ Device & System Control
+Shortcut
+Set Ringtone Volume
+Presets the exact ringer volume you prefer.
+⚙️ Device & System Control
+Shortcut
+Set the stage
+Activates Stage Manager with both Dock and Recent Apps visible.
+⚙️ Device & System Control
+Shortcut
+Set up Back Tap
+(Contextual utility for accessibility taps).
+⚙️ Device & System Control
+Shortcut
+Show Spotlight search
+Activates the system search bar via keyboard automation.
+⚙️ Device & System Control
+Shortcut
+Show the Dock
+Activates Stage Manager with the dock explicitly enabled.
+⚙️ Device & System Control
+Shortcut
+Shut down
+Turns off the device after a confirmation prompt.
+⚙️ Device & System Control
+Shortcut
+Silencio
+Silences Apple Watch, enables DND, 0% volume, and vibrates.
+⚙️ Device & System Control
+Shortcut
+Switch to default wallpaper
+Removes Focus-tied wallpapers and sets the default.
+⚙️ Device & System Control
+Shortcut
+Switch wallpaper
+Menu to pick between named iOS wallpapers.
+⚙️ Device & System Control
+Shortcut
+Toggle Airplane Mode
+Flips the radio silence mode.
+⚙️ Device & System Control
+Shortcut
+Toggle appearance
+Flips Dark Mode / Light Mode.
+⚙️ Device & System Control
+Shortcut
+Toggle Bluetooth
+Flips the Bluetooth radio.
+⚙️ Device & System Control
+Shortcut
+Toggle Control Center
+Opens or closes the CC shade via Siri.
+⚙️ Device & System Control
+Shortcut
+Toggle flashlight
+Turns the LED on/off at 50% brightness.
+⚙️ Device & System Control
+Shortcut
+Toggle Night Shift
+Flips the blue-light reduction filter.
+⚙️ Device & System Control
+Shortcut
+Toggle Stage Manager
+Toggles the iPad/Mac windowing system entirely.
+⚙️ Device & System Control
+Shortcut
+Toggle True Tone
+Flips the ambient color-matching sensor.
+⚙️ Device & System Control
+Shortcut
+Turn Bluetooth on
+Forces the BT radio to an ON state.
+⚙️ Device & System Control
+Shortcut
+Turn Personal Hotspot on
+Enables tethering for other devices.
+⚙️ Device & System Control
+Shortcut
+Turn Wi-Fi off
+Disconnects and names the disconnected network.
+⚙️ Device & System Control
+Shortcut
+Turn Wi-Fi on
+Connects and displays the SSID.
+📁 File & Folder Management
+Action
+Extract Text from Image
+OCR scanner for images.
+📁 File & Folder Management
+Action
+Format File Size
+Converts byte counts to readable text (KB, MB, GB).
+📁 File & Folder Management
+Action
+Get Text from PDF
+Extracts raw text from documents.
+📁 File & Folder Management
+Action
+Make Image from PDF Page
+Renders documents into images.
+📁 File & Folder Management
+Action
+Set Name
+Changes a file name (can alter extensions like .csv).
+📁 File & Folder Management
+Shortcut
+Copy iCloud link
+Selects a file and generates a public sharing URL.
+📁 File & Folder Management
+Shortcut
+Download iCloud Drive
+Forces an entire iCloud folder to download offline locally.
+📁 File & Folder Management
+Shortcut
+Open from Pages folder
+Gets contents of the Pages iCloud folder and opens a selection.
+📁 File & Folder Management
+Shortcut
+Open icons folder
+Opens a filing folder for generated shortcut icons.
+📁 File & Folder Management
+Shortcut
+Open Screenshots folder
+Opens the /Shortcuts/Screenshots/ directory in iCloud.
+📁 File & Folder Management
+Shortcut
+Resize and rename PNG
+Resizes images to 2048px, appends numbers, and saves to Files.
+📁 File & Folder Management
+Shortcut
+Search Files
+Prompts for a query and searches the Files app.
+📁 File & Folder Management
+Shortcut
+Show My Documents
+Opens the primary Documents folder.
+💵 Finance & Wallet
+Shortcut
+Calculate tip
+Calculates percentage and adds it to the bill total.
+💵 Finance & Wallet
+Shortcut
+Change my Apple Pay card
+Deep links to Wallet & Apple Pay settings to swap default cards.
+💵 Finance & Wallet
+Shortcut
+Check business taxes
+Opens QuickBooks Self-Employed tax page.
+💵 Finance & Wallet
+Shortcut
+Check my bank accounts
+Menu to open various banking apps or websites.
+💵 Finance & Wallet
+Shortcut
+Log mileage with QuickBooks
+Opens the app to log business trip miles.
+💵 Finance & Wallet
+Shortcut
+Manage bank accounts
+Opens QuickBooks to sync/connect bank feeds.
+💵 Finance & Wallet
+Shortcut
+Open my business account
+(General routing shortcut for business banking).
+💵 Finance & Wallet
+Shortcut
+Open QuickBooks Self-Employed
+Opens the web dashboard (prompts login if needed).
+💵 Finance & Wallet
+Shortcut
+Save time and money at Ramp dot com
+Affiliate link shortcut for TBPN sponsor Ramp.
+💵 Finance & Wallet
+Shortcut
+Send money
+Prompts for contact, description, and amount via Apple Pay.
+💵 Finance & Wallet
+Shortcut
+Show Apple Cash
+Opens Wallet to view balance, send, or request money.
+💵 Finance & Wallet
+Shortcut
+Show my business checking card
+Opens Wallet to a specific debit card.
+💵 Finance & Wallet
+Shortcut
+Show my business credit card
+Opens Wallet to a specific credit card.
+💵 Finance & Wallet
+Shortcut
+Show my debit card
+Opens Wallet to daily purchasing card.
+💵 Finance & Wallet
+Shortcut
+Show my driver’s insurance card
+Opens Geico/insurance pass.
+💵 Finance & Wallet
+Shortcut
+Show my expenses card
+Opens Wallet to the primary expense card.
+💵 Finance & Wallet
+Shortcut
+Show my gift card
+Opens a specific stored store card (e.g., coffee shop).
+💵 Finance & Wallet
+Shortcut
+Show my metro card
+Opens BART/SmarTrip transit passes.
+💵 Finance & Wallet
+Shortcut
+Show my rewards credit card
+Opens Wallet to a points-focused card.
+💵 Finance & Wallet
+Shortcut
+Show QuickBooks reports
+Visualizes progress and reports.
+💵 Finance & Wallet
+Shortcut
+Split bills
+Divides a payment by 2 and sends an Apple Pay request.
+🩺 Health & Fitness
+Action
+Find Health Samples
+Queries the database for specific biometric metrics.
+🩺 Health & Fitness
+Action
+Log Health Sample
+Writes a specific data point to Apple Health.
+🩺 Health & Fitness
+Action
+Log Workout
+Logs activities (running, cycling, etc.) without an Apple Watch.
+🩺 Health & Fitness
+Shortcut
+Check nutrition
+Displays food-logging data in the Health app.
+🩺 Health & Fitness
+Shortcut
+Log caffeine
+Prompts drink type, logs mg, and compares to daily limits.
+🩺 Health & Fitness
+Shortcut
+Send a Health sharing invite
+Generates an invite to share medical data with a doctor/family.
+🩺 Health & Fitness
+Shortcut
+Show my Allergies records
+Shows clinical allergy records.
+🩺 Health & Fitness
+Shortcut
+Show my Body Measurements
+Displays weight, BMI, body fat, and waist stats.
+🩺 Health & Fitness
+Shortcut
+Show my Clinical Notes records
+Shows doctor notes from Health Records.
+🩺 Health & Fitness
+Shortcut
+Show my Conditions records
+Shows chronic conditions from Health Records.
+🩺 Health & Fitness
+Shortcut
+Show my Cycle Tracking data
+Opens menstrual cycle logs.
+🩺 Health & Fitness
+Shortcut
+Show my Health Trends
+Views automated notifications on changing health baselines.
+🩺 Health & Fitness
+Shortcut
+Show my Heart data
+Opens ECG, heart rate, and cardiovascular metrics.
+🩺 Health & Fitness
+Shortcut
+Show my Lab Results records
+Shows bloodwork and lab tests.
+🩺 Health & Fitness
+Shortcut
+Show my Medications data
+Opens the drug tracker and interaction checker.
+🩺 Health & Fitness
+Shortcut
+Show my Mental Wellbeing data
+Opens mood logging and mental health assessments.
+🩺 Health & Fitness
+Shortcut
+Show my Other Health data
+Catch-all for miscellaneous tracked data.
+🩺 Health & Fitness
+Shortcut
+Show my Procedures records
+Shows surgical/medical procedure history.
+🩺 Health & Fitness
+Shortcut
+Show my Respiratory data
+Shows blood oxygen, rate, and sleep apnea alerts.
+🩺 Health & Fitness
+Shortcut
+Show my Symptoms data
+Opens the symptom tracker (headaches, cramps, etc.).
+🩺 Health & Fitness
+Shortcut
+Start a cooldown
+Starts a cooldown workout and enables ANC on AirPods.
+🩺 Health & Fitness
+Shortcut
+Start an outdoor walk
+Starts a walk, enables Low Power Mode, logs UV index.
+🩺 Health & Fitness
+Shortcut
+Time for a bike ride
+Enables Adaptive audio and starts a cycling workout.
+🩺 Health & Fitness
+Shortcut
+Time for a run
+Enables Adaptive audio and starts a running workout.
+🩺 Health & Fitness
+Shortcut
+Time for a tennis
+Enables Adaptive audio and starts a tennis workout.
+🏠 HomeKit & Smart Devices
+Action
+Control Home
+Sets scenes or accessories in a specified Home.
+🏠 HomeKit & Smart Devices
+Action
+Get the state of Home
+Reads the current status (brightness, power) of an accessory.
+🏠 HomeKit & Smart Devices
+Shortcut
+Heat up my coffee
+Opens the Ember mug app.
+🏠 HomeKit & Smart Devices
+Shortcut
+I’m working late
+Softens studio lights and turns off the rest of the house.
+🏠 HomeKit & Smart Devices
+Shortcut
+Toggle all accessories
+Toggles Elgato Key Lights and strips via Control Center app.
+🏠 HomeKit & Smart Devices
+Shortcut
+Toggle right Key Light
+Toggles a specific Elgato light.
+🏠 HomeKit & Smart Devices
+Shortcut
+Toggle Studio Key Light
+Toggles an Eve Switch for a 42" softbox.
+🏠 HomeKit & Smart Devices
+Shortcut
+Toggle the Christmas lights
+Flips smart plugs attached to holiday lights.
+🏠 HomeKit & Smart Devices
+Shortcut
+Toggle the Kitchen lights
+Flips Hue lights in the kitchen.
+🏠 HomeKit & Smart Devices
+Shortcut
+Toggle the Studio lights
+Flips specific smart bulbs in a workspace.
+🏠 HomeKit & Smart Devices
+Shortcut
+Turn the espresso machine off
+Disables a smart plug.
+🏠 HomeKit & Smart Devices
+Shortcut
+What’re the conditions inside?
+Pulls temp/humidity from an Eve Room or HomePod mini.
+📝 Journal App
+Shortcut
+Create audio entry
+Opens Journal directly to the voice recorder.
+📝 Journal App
+Shortcut
+Create bookmarked entry
+Prompts text/title and adds it to Journal marked as Bookmarked.
+📝 Journal App
+Shortcut
+Create Journal entry
+Prompts text and creates a standard text entry.
+📝 Journal App
+Shortcut
+Create photo entry
+Selects image from Photos/Files, asks for text, and creates entry.
+📝 Journal App
+Shortcut
+Open from saved searches for entries
+Menu of pre-programmed queries to search the Journal.
+📝 Journal App
+Shortcut
+Open Journal settings
+Deep links to change lock settings or schedules.
+📝 Journal App
+Shortcut
+Open my Journal
+Deep links directly into the app.
+📝 Journal App
+Shortcut
+Search my Journal entries
+Prompts for a query and opens the search results.
+🗺️ Maps & Transit
+Action
+Find Places
+Searches for nearby businesses using Apple Maps data.
+🗺️ Maps & Transit
+Shortcut
+Add note for parked car
+Prompts for text to remember a parking spot.
+🗺️ Maps & Transit
+Shortcut
+Analyze address
+Menu to share, show in Maps, get directions, or get travel time.
+🗺️ Maps & Transit
+Shortcut
+Change Parked Car location
+Manually overrides the GPS location of the parked car.
+🗺️ Maps & Transit
+Shortcut
+Check altitude
+Extracts Z-axis elevation from current location.
+🗺️ Maps & Transit
+Shortcut
+Check the WalkScore here
+Opens WalkScore.com for the current GPS coordinate.
+🗺️ Maps & Transit
+Shortcut
+Explore nearby landmarks
+Searches local Maps data for landmarks and provides routing.
+🗺️ Maps & Transit
+Shortcut
+Find my car in Google Maps
+Opens the Apple Parked Car variable inside Google Maps.
+🗺️ Maps & Transit
+Shortcut
+Get bus directions
+Prompts destination and routes via Transit mode.
+🗺️ Maps & Transit
+Shortcut
+Get driving directions
+Prompts destination and routes via Driving mode.
+🗺️ Maps & Transit
+Shortcut
+Get travel time home
+Shows a notification with ETA to a pre-filled home address.
+🗺️ Maps & Transit
+Shortcut
+Get travel time to work
+Shows ETA and routing to a pre-filled work address.
+🗺️ Maps & Transit
+Shortcut
+Log this location
+Appends date and Lat/Long to a specific Apple Note.
+🗺️ Maps & Transit
+Shortcut
+Meet at the halfway point
+Asks for a friend's location, finds the midpoint, and searches for venues.
+🗺️ Maps & Transit
+Shortcut
+Request ride
+Prompts destination/passengers and opens Uber/Lyft.
+🗺️ Maps & Transit
+Shortcut
+Request ride from pick-up spot
+Custom flow for non-current-location pickups.
+🗺️ Maps & Transit
+Shortcut
+Request ride to next meeting
+Parses calendar for next location and calls a car.
+🗺️ Maps & Transit
+Shortcut
+Search Apple Maps
+Encodes query and deep links into Maps.
+🗺️ Maps & Transit
+Shortcut
+Set parked car
+Drops a pin at the current location in Maps.
+🗺️ Maps & Transit
+Shortcut
+Show me where my car is parked
+Generates a quick-look preview of the parking spot.
+🗺️ Maps & Transit
+Shortcut
+Take me to my car
+Generates walking directions to the saved vehicle.
+🗺️ Maps & Transit
+Shortcut
+When did I park my car?
+Returns the timestamp of when the car was parked.
+🗺️ Maps & Transit
+Shortcut
+Where did I park?
+Prompts Siri to check the parking location.
+🎙️ Mastodon & Ivory
+Shortcut
+Add account to Mastodon list
+Grabs a handle from a link and adds it to a Mastodon list.
+🎙️ Mastodon & Ivory
+Shortcut
+Browse Trending posts in Ivory
+Opens the trending timeline.
+🎙️ Mastodon & Ivory
+Shortcut
+Create Mastodon List
+Uses the API to generate a new list.
+🎙️ Mastodon & Ivory
+Shortcut
+Follow @matthewcassinelli in Ivory
+Opens author's profile to follow.
+🎙️ Mastodon & Ivory
+Shortcut
+Look up Mastodon account ID
+Resolves a user's API identifier from their handle.
+🎙️ Mastodon & Ivory
+Shortcut
+Mastodon API List Read Access Token
+Stores API read token as a variable.
+🎙️ Mastodon & Ivory
+Shortcut
+Mastodon API List Write Access Token
+Stores API write token as a variable.
+🎙️ Mastodon & Ivory
+Shortcut
+Open into a List in Ivory
+Pulls API data and deep links into a specific list.
+🎙️ Mastodon & Ivory
+Shortcut
+Open List in Ivory
+Opens a predefined list URL in the app.
+🎙️ Mastodon & Ivory
+Shortcut
+Open MacStories on Mastodon
+Opens the publication's profile.
+🎙️ Mastodon & Ivory
+Shortcut
+Open Mastodon bookmarks
+Shows saved posts.
+🎙️ Mastodon & Ivory
+Shortcut
+Open Mastodon favorites
+Shows liked posts.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my filters in Ivory
+Manages muted words, users, and hashtags.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my Ivory timeline
+Opens the main chronological feed.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my lists in Ivory
+Shows the directory of lists.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my mentions in Ivory
+Filters notifications to replies only.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my notifications in Ivory
+Opens the general activity feed.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my profile in Ivory
+Shows your own user profile.
+🎙️ Mastodon & Ivory
+Shortcut
+Open my stats in Ivory
+Opens Ivory's custom statistics tab.
+🎙️ Mastodon & Ivory
+Shortcut
+Repost thread to Mastodon
+Scrapes a Threads post and drafts a quote-post for Mastodon.
+🎙️ Mastodon & Ivory
+Shortcut
+Scrape Mastodon link
+(Extracts data from a Mastodon post URL).
+🎙️ Mastodon & Ivory
+Shortcut
+Search in Ivory
+Prompts query and searches users/posts.
+🎙️ Mastodon & Ivory
+Shortcut
+Switch Mastodon accounts in Ivory
+Toggles between multiple logged-in profiles.
+🎙️ Mastodon & Ivory
+Shortcut
+View my Mastodon profile
+(Native/Web alternative to the Ivory shortcut).
+📸 Media & Recording
+Action
+Record Audio
+Uses the microphone to capture an audio file.
+📸 Media & Recording
+Action
+Shazam It
+Identifies playing music using Shazam's database.
+📸 Media & Recording
+Shortcut
+Convert Live Photo into Video or GIF
+Changes the format of moving images.
+📸 Media & Recording
+Shortcut
+Create voice memo
+Starts a recording with a default title.
+📸 Media & Recording
+Shortcut
+Encode audio
+Records audio and converts it to Base64 text for clipboard.
+📸 Media & Recording
+Shortcut
+Encode audio recording as text
+Selects an existing file and converts to Base64.
+📸 Media & Recording
+Shortcut
+Just press record
+Opens the 3rd party app "Just Press Record" and starts.
+📸 Media & Recording
+Shortcut
+Make photos into GIF
+Stitches multiple images into an animation.
+📸 Media & Recording
+Shortcut
+Play confirmation sound
+Plays a specific audio file (useful for NFC tag feedback).
+📸 Media & Recording
+Shortcut
+Play encoded audio
+Decodes Base64 text back into audio and plays it at 35% vol.
+📸 Media & Recording
+Shortcut
+Play from soundboard
+Menu of Base64 encoded sounds to play on demand.
+📸 Media & Recording
+Shortcut
+Play Mac sound
+Picks a random system sound from macOS and plays it.
+📸 Media & Recording
+Shortcut
+Quick record
+(Utility for rapid audio capture).
+📸 Media & Recording
+Shortcut
+Record a voice memo
+Opens Voice Memos and starts immediately.
+📸 Media & Recording
+Shortcut
+Record and trim audio
+Records audio, prompts the user to trim it, and saves to Files.
+📸 Media & Recording
+Shortcut
+Record as AIFF
+Captures audio and encodes it to uncompressed AIFF.
+📸 Media & Recording
+Shortcut
+Shoot GIF
+Opens camera to snap 3 photos and stitches them into a GIF.
+📸 Media & Recording
+Shortcut
+Take Photo
+Opens the camera to take a picture.
+📸 Media & Recording
+Shortcut
+Take RAW photos
+Opens the Halide app to shoot uncompressed images.
+🌐 Network & Web
+Action
+Get Contents of URL
+Makes HTTP requests (GET, POST, PUT) and downloads files.
+🌐 Network & Web
+Action
+Get Current IP Address
+Returns local or external IP.
+🌐 Network & Web
+Action
+Get Network Details
+Gets information about connected SSIDs.
+🌐 Network & Web
+Action
+Run Javascript on Web Page
+Executes JS via the Safari Action Extension.
+🌐 Network & Web
+Action
+Run Script over SSH
+Executes shell scripts on remote computers.
+🌐 Network & Web
+Shortcut
+Check network quality
+Runs the networkQuality shell script on Mac or Speedtest app.
+🌐 Network & Web
+Shortcut
+Convert YouTube chapters to linked list
+Parses YouTube timestamps into clickable markdown links.
+🌐 Network & Web
+Shortcut
+Redirect deep link
+Bypasses apps to force a URL to open in Safari.
+🌐 Network & Web
+Shortcut
+Search the web
+Prompts for a query and opens Google.
+📓 Notes, Files, & Text
+Shortcut
+Add list elements
+Prepends an asterisk and space to new lines for Markdown.
+📓 Notes, Files, & Text
+Shortcut
+Capitalize Every Word
+Converts text to Title Case.
+📓 Notes, Files, & Text
+Shortcut
+Change text case
+Menu to swap text between UPPER, lower, Title, or Sentence case.
+📓 Notes, Files, & Text
+Shortcut
+Convert rich text to Ulysses markdown
+Converts format and pushes to Ulysses.
+📓 Notes, Files, & Text
+Shortcut
+Convert to sentence case
+Capitalizes the first letter of sentences only.
+📓 Notes, Files, & Text
+Shortcut
+Copy Markdown image with caption
+Formats text into a ![caption](image) syntax.
+📓 Notes, Files, & Text
+Shortcut
+Copy Markdown link for URL
+Extracts page title and formats as [Title](URL).
+📓 Notes, Files, & Text
+Shortcut
+Count characters in text
+Returns string length.
+📓 Notes, Files, & Text
+Shortcut
+Count words in text
+Returns word count and speaks it via Siri.
+📓 Notes, Files, & Text
+Shortcut
+Dictate note
+Captures speech and saves it as an Apple Note.
+📓 Notes, Files, & Text
+Shortcut
+Find and replace
+Regex or string replacement utility.
+📓 Notes, Files, & Text
+Shortcut
+Get definition
+Shows the dictionary definition of an input word.
+📓 Notes, Files, & Text
+Shortcut
+Name an emoji
+Returns the official unicode name for a given emoji.
+📓 Notes, Files, & Text
+Shortcut
+NATO Alphabet
+Converts words to phonetic spelling (e.g., Alfa, Papa).
+📓 Notes, Files, & Text
+Shortcut
+Open a note
+Menu of the 20 most recently modified notes.
+📓 Notes, Files, & Text
+Shortcut
+Open my Quick Notes
+Opens the specific Quick Notes folder.
+📓 Notes, Files, & Text
+Shortcut
+Open the Attachment Browser
+Shows photos, scans, and links saved inside Notes.
+📓 Notes, Files, & Text
+Shortcut
+Percent Encode text
+Escapes URLs so they function properly in web requests.
+📓 Notes, Files, & Text
+Shortcut
+Remove empty lines
+Cleans up whitespace from copied text.
+📓 Notes, Files, & Text
+Shortcut
+Remove list elements
+Strips bullets/hyphens from text.
+📓 Notes, Files, & Text
+Shortcut
+Spell check
+Corrects spelling and prompts for confirmation before copying.
+📓 Notes, Files, & Text
+Shortcut
+Toggle Local Account
+Toggles the "On this device" account setting for Notes.
+📓 Notes, Files, & Text
+Shortcut
+Wrap text
+Adds parentheses/brackets around a string.
+📓 Notes, Files, & Text
+Shortcut
+Wrap text as code block
+Surrounds text in Markdown backticks (```).
+📓 Notion Ecosystem
+Shortcut
+Change the view in Notion
+Menu to switch Calendar between Month, Week, and Day views.
+📓 Notion Ecosystem
+Shortcut
+Copy ID from Notion link
+Extracts the 32-character database/page ID from a URL.
+📓 Notion Ecosystem
+Shortcut
+Copy View from Notion link
+Extracts the specific View ID from a database URL.
+📓 Notion Ecosystem
+Shortcut
+Create new page in Notion
+Opens URL to a blank Notion page.
+📓 Notion Ecosystem
+Shortcut
+Get Help with Notion
+Opens Notion Academy and documentation.
+📓 Notion Ecosystem
+Shortcut
+Open a single page in Notion
+Hardcoded shortcut to jump to a specific page.
+📓 Notion Ecosystem
+Shortcut
+Open a Teamspace in Notion
+Feeds a copied ID into the app.
+📓 Notion Ecosystem
+Shortcut
+Open All Mail in Notion Mail
+Shows unread, read, and archived emails.
+📓 Notion Ecosystem
+Shortcut
+Open Drafts in Notion Mail
+Opens unsent messages.
+📓 Notion Ecosystem
+Shortcut
+Open from a team Pages in Notion
+Menu of pages within a specific workspace.
+📓 Notion Ecosystem
+Shortcut
+Open from my Teamspaces in Notion
+Menu to select and open a Teamspace.
+📓 Notion Ecosystem
+Shortcut
+Open from my Workspace pages in Notion
+Hierarchical menu (Teamspace -> Page).
+📓 Notion Ecosystem
+Shortcut
+Open Meetings in Notion
+Opens transcription and AI meeting notes page.
+📓 Notion Ecosystem
+Shortcut
+Open my Notion home page
+Opens dashboard of recent pages and events.
+📓 Notion Ecosystem
+Shortcut
+Open Notion AI
+Opens Q&A bot with context of the current page.
+📓 Notion Ecosystem
+Shortcut
+Open Notion Calendar
+Launches app or fallback URL.
+📓 Notion Ecosystem
+Shortcut
+Open Notion Mail
+Launches app or fallback URL.
+📓 Notion Ecosystem
+Shortcut
+Open page in Side Peek
+Modifies a URL to open as a subpage flyout.
+📓 Notion Ecosystem
+Shortcut
+Open Search in Notion Mail
+Focuses the query box.
+📓 Notion Ecosystem
+Shortcut
+Open Sent in Notion Mail
+Shows past emails grouped by date.
+📓 Notion Ecosystem
+Shortcut
+Open Settings in Notion Mail
+Access AI, filters, and snippet settings.
+📓 Notion Ecosystem
+Shortcut
+Open Snippets in Notion Mail
+Manage email templates.
+📓 Notion Ecosystem
+Shortcut
+Open Spam in Notion Mail
+Checks the junk folder.
+📓 Notion Ecosystem
+Shortcut
+Open the Day view in Notion
+Calendar: Today's events.
+📓 Notion Ecosystem
+Shortcut
+Open the Inbox in Notion Mail
+Shows recent emails.
+📓 Notion Ecosystem
+Shortcut
+Open the Marketplace in Notion
+Browse predesigned templates.
+📓 Notion Ecosystem
+Shortcut
+Open the Month view in Notion
+Calendar: Current month.
+📓 Notion Ecosystem
+Shortcut
+Open the Trash in Notion Mail
+Recover deleted emails.
+📓 Notion Ecosystem
+Shortcut
+Open the Week view in Notion
+Calendar: Current week.
+📓 Notion Ecosystem
+Shortcut
+Open to a Day in Notion
+Calendar: Prompts date, opens to that specific day.
+📓 Notion Ecosystem
+Shortcut
+Open to a Month in Notion
+Calendar: Prompts date, opens to that specific month.
+📓 Notion Ecosystem
+Shortcut
+Open to a Week in Notion
+Calendar: Prompts date, opens to that specific week.
+📓 Notion Ecosystem
+Shortcut
+Open to any Date in Notion
+Calendar: Master selector for view and date.
+📓 Notion Ecosystem
+Shortcut
+Search for emails in Notion Mail
+Prompts for a query and passes it to the app.
+🎧 Podcasts & Audio Apps
+Action
+Get Episodes for Podcast
+Returns a list of episodes from a show.
+🎧 Podcasts & Audio Apps
+Action
+Get Podcasts from Library
+Gets a list of all subscribed shows.
+🎧 Podcasts & Audio Apps
+Action
+Search Podcasts
+Queries the Apple Podcasts directory.
+🎧 Podcasts & Audio Apps
+Shortcut
+Check length of episodes
+Calculates and lists durations for a show's episodes.
+🎧 Podcasts & Audio Apps
+Shortcut
+Copy podcast playlist player embed
+Generates HTML embed code for sharing episodes.
+🎧 Podcasts & Audio Apps
+Shortcut
+Get RSS feed link
+Searches Apple Podcasts and extracts the raw RSS URL.
+🎧 Podcasts & Audio Apps
+Shortcut
+Get Transistor API key
+Placeholder utility to store podcast hosting credentials.
+🎧 Podcasts & Audio Apps
+Shortcut
+Get Transistor user ID
+Uses API to extract the user's ID.
+🎧 Podcasts & Audio Apps
+Shortcut
+Open in Podcasts
+Finds the current Overcast episode and opens it in Apple Podcasts.
+🎧 Podcasts & Audio Apps
+Shortcut
+Overcast Queue
+Resumes the primary continuous playback playlist.
+🎧 Podcasts & Audio Apps
+Shortcut
+Play a station
+Menu to select and play an Apple Podcasts station.
+🎧 Podcasts & Audio Apps
+Shortcut
+Play my Creator station
+Plays custom station for creator/entrepreneur shows.
+🎧 Podcasts & Audio Apps
+Shortcut
+Play my Productivity station
+Plays custom station for productivity shows.
+🎧 Podcasts & Audio Apps
+Shortcut
+Play my Technology station
+Plays custom station for weekly tech shows.
+🎧 Podcasts & Audio Apps
+Shortcut
+Play TBPN on Apple Podcasts
+Finds and plays the latest TBPN episode.
+🎧 Podcasts & Audio Apps
+Shortcut
+Podcast Walk
+(Workflow combining workout tracking and audio).
+🎧 Podcasts & Audio Apps
+Shortcut
+Relay FM Live
+Opens Discord, then Safari to stream the live show.
+🛠️ Scripting & Control Flow
+Action
+Add to Variable
+Appends data to an existing variable array.
+🛠️ Scripting & Control Flow
+Action
+Ask for Input
+Prompts the user with a text/number/date dialog box.
+🛠️ Scripting & Control Flow
+Action
+Choose from List
+Presents an array and waits for the user to pick one/multiple.
+🛠️ Scripting & Control Flow
+Action
+Choose from Menu
+Creates routing logic based on visual button choices.
+🛠️ Scripting & Control Flow
+Action
+Combine Text
+Joins array items with a delimiter (e.g., new lines, commas).
+🛠️ Scripting & Control Flow
+Action
+Comment
+Non-executable block used for developer notes.
+🛠️ Scripting & Control Flow
+Action
+Copy to Clipboard
+Saves output to the system clipboard.
+🛠️ Scripting & Control Flow
+Action
+Dictionary
+Creates a JSON-like object of Key-Value pairs.
+🛠️ Scripting & Control Flow
+Action
+Format Date
+Converts Date objects to formatted strings.
+🛠️ Scripting & Control Flow
+Action
+Format Number
+Converts Integers/Floats to strings.
+🛠️ Scripting & Control Flow
+Action
+Get Clipboard
+Pulls data from the system clipboard.
+🛠️ Scripting & Control Flow
+Action
+Get Dictionary from Input
+Parses JSON or Plist into a Dictionary object.
+🛠️ Scripting & Control Flow
+Action
+Get Dictionary Value
+Extracts data using a Key.
+🛠️ Scripting & Control Flow
+Action
+Get Group from Matched Text
+Extracts Regex capture groups.
+🛠️ Scripting & Control Flow
+Action
+Get Item from List
+Pulls First, Last, Random, or Indexed items from an array.
+🛠️ Scripting & Control Flow
+Action
+Get Name
+Returns the file name or system title of an entity.
+🛠️ Scripting & Control Flow
+Action
+Get Text from Input
+Coerces any object into plain text.
+🛠️ Scripting & Control Flow
+Action
+Get URLs from Input
+Extracts links from a block of text.
+🛠️ Scripting & Control Flow
+Action
+If
+Conditional logic branching.
+🛠️ Scripting & Control Flow
+Action
+Match Text
+Executes Regular Expressions (Regex).
+🛠️ Scripting & Control Flow
+Action
+Nothing
+A deliberate No-Op used to break data streams.
+🛠️ Scripting & Control Flow
+Action
+Number
+Defines a hardcoded Integer or Float.
+🛠️ Scripting & Control Flow
+Action
+Random Number
+Generates an integer between a Min and Max.
+🛠️ Scripting & Control Flow
+Action
+Repeat with Each
+Loops logic over an array of items.
+🛠️ Scripting & Control Flow
+Action
+Replace Text
+Swaps strings (supports Regex).
+🛠️ Scripting & Control Flow
+Action
+Set Variable
+Assigns data to a named object.
+🛠️ Scripting & Control Flow
+Action
+Show Alert
+Displays a blocking modal with OK/Cancel.
+🛠️ Scripting & Control Flow
+Action
+Show Notification
+Triggers an iOS banner alert.
+🛠️ Scripting & Control Flow
+Action
+Show Result
+Displays text in a modal (or reads via Siri).
+🛠️ Scripting & Control Flow
+Action
+Split Text
+Breaks a string into a list via delimiters.
+🛠️ Scripting & Control Flow
+Action
+Stop and Output
+Halts the shortcut and passes data back to the caller.
+🛠️ Scripting & Control Flow
+Action
+Text
+Defines a hardcoded string.
+🛠️ Scripting & Control Flow
+Shortcut
+Action Shortcuts
+Context-aware master script for the iPhone Action Button.
+🛠️ Scripting & Control Flow
+Shortcut
+Add to Home Screen from Contacts
+Assigns custom contact photos as app icons on the home screen.
+🛠️ Scripting & Control Flow
+Shortcut
+Copy my Shortcuts folder names
+CLI/Regex script to extract all folder titles.
+🛠️ Scripting & Control Flow
+Shortcut
+Copy to my clipboard manager
+Stores clipboard history locally.
+🛠️ Scripting & Control Flow
+Shortcut
+Get a list of my shortcut names
+Iterates through folders and extracts titles.
+🛠️ Scripting & Control Flow
+Shortcut
+Open all shortcuts
+Opens the "All Shortcuts" view in the app.
+🛠️ Scripting & Control Flow
+Shortcut
+Open any app
+Parses device apps alphabetically and launches choice.
+🛠️ Scripting & Control Flow
+Shortcut
+Open my Automations
+Deep links to the Automations tab.
+🛠️ Scripting & Control Flow
+Shortcut
+Run a shortcut from a folder
+Menu to browse and execute nested shortcuts.
+🛠️ Scripting & Control Flow
+Shortcut
+Search Shortcuts
+Prompts a query and filters the Shortcuts app.
+🛠️ Scripting & Control Flow
+Shortcut
+Show my Menu Bar shortcuts
+Deep links to sort macOS menu bar folders.
+🛠️ Scripting & Control Flow
+Shortcut
+Show my Shortcuts mind map
+Opens documentation in MindNode.
+🛠️ Scripting & Control Flow
+Shortcut
+Special characters
+Menu of symbols that copy directly to the clipboard.
+📱 Social Media & Comms
+Shortcut
+Chat on X
+Opens the DM interface for X/Twitter.
+📱 Social Media & Comms
+Shortcut
+Check my DMs
+(Legacy) Slides into Twitter DMs.
+📱 Social Media & Comms
+Shortcut
+Check my Mentions
+(Legacy) Opens Twitter notifications.
+📱 Social Media & Comms
+Shortcut
+Check my Mentions on X
+Opens X notifications (filters to mentions on Mac).
+📱 Social Media & Comms
+Shortcut
+Copy Instagram hashtags
+Menu of favorite tags to copy to clipboard.
+📱 Social Media & Comms
+Shortcut
+Create a Bookmark Folder on X
+Hits the endpoint to make a new X folder.
+📱 Social Media & Comms
+Shortcut
+Create a List on X
+Opens the creation modal for X lists.
+📱 Social Media & Comms
+Shortcut
+Create new Thread
+Opens the deep link to compose on Threads.
+📱 Social Media & Comms
+Shortcut
+Explore on X
+Opens the trending/news dashboard.
+📱 Social Media & Comms
+Shortcut
+Find Quotes and Replies for this post on X
+Reformats URL to execute advanced search for quote-tweets.
+📱 Social Media & Comms
+Shortcut
+Manage X premium
+Opens the subscription/Grok management page.
+📱 Social Media & Comms
+Shortcut
+OCR Thread
+Screenshots a post, extracts text, and formats it for storage.
+📱 Social Media & Comms
+Shortcut
+Open into a List from X
+Menu to open specific X lists via manual IDs.
+📱 Social Media & Comms
+Shortcut
+Open Instagram Explore
+Deep links to the explore tab.
+📱 Social Media & Comms
+Shortcut
+Open MacStories on Bluesky
+Opens the publication on Bluesky.
+📱 Social Media & Comms
+Shortcut
+Open my Bookmarks on X
+Opens saved posts.
+📱 Social Media & Comms
+Shortcut
+Open my Instagram DMs
+Deep links to the inbox.
+📱 Social Media & Comms
+Shortcut
+Open my Instagram profile
+Navigates to user's IG page.
+📱 Social Media & Comms
+Shortcut
+Open my Likes on X
+Shows liked posts.
+📱 Social Media & Comms
+Shortcut
+Open my Lists on X
+Opens the Lists directory.
+📱 Social Media & Comms
+Shortcut
+Open my Profile on X
+Copies profile link and opens it.
+📱 Social Media & Comms
+Shortcut
+Open my Reddit profile
+Opens user page in Apollo.
+📱 Social Media & Comms
+Shortcut
+Open my Twitter Lists
+(Legacy) Opens curated lists.
+📱 Social Media & Comms
+Shortcut
+Open Settings on X
+Deep links to privacy/security settings.
+📱 Social Media & Comms
+Shortcut
+Open TikTok
+Launches app and immediately mutes device volume.
+📱 Social Media & Comms
+Shortcut
+Open Twitter
+Cross-platform routing to open Twitter/X.
+📱 Social Media & Comms
+Shortcut
+Open username in Threads
+Prompts for a handle and redirects.
+📱 Social Media & Comms
+Shortcut
+Post link to Threads
+Formats a URL to share.
+📱 Social Media & Comms
+Shortcut
+Post to Instagram on the Mac
+Opens web composer.
+📱 Social Media & Comms
+Shortcut
+Post to Instagram Stories
+Opens IG directly to the camera view.
+📱 Social Media & Comms
+Shortcut
+Post to Threads
+Encodes text to URL scheme to draft a post.
+📱 Social Media & Comms
+Shortcut
+Search my own posts on X
+Formats advanced search for from:[user] [keyword].
+📱 Social Media & Comms
+Shortcut
+Search on Twitter
+(Legacy) Prompts query and searches.
+📱 Social Media & Comms
+Shortcut
+Search on X
+Prompts query and searches.
+📱 Social Media & Comms
+Shortcut
+Search posts from people I follow on X
+Formats advanced search to filter:follows.
+📱 Social Media & Comms
+Shortcut
+Search Twitter
+(Legacy) Menu of advanced searches (Moments, Follows, Self).
+📱 Social Media & Comms
+Shortcut
+Send a tweet
+All-in-one composer.
+📱 Social Media & Comms
+Shortcut
+Share my Threads profile
+Copies/shares your URL or generates a QR code.
+📱 Social Media & Comms
+Shortcut
+Show my Profile in Threads
+Switches to your own page.
+📱 Social Media & Comms
+Shortcut
+Show my Timeline
+(Legacy) Opens standard feed.
+📱 Social Media & Comms
+Shortcut
+Show my Timeline on X
+Opens standard feed.
+📱 Social Media & Comms
+Shortcut
+View old Instagrams
+Opens the local iOS photo album of posted content.
+✅ Task Management & Timers
+Action
+Find Calendar Events
+Searches the calendar library with filters/limits.
+✅ Task Management & Timers
+Action
+Get Details of Calendar Events
+Extracts start/end, location, duration, attendees.
+✅ Task Management & Timers
+Action
+Get Details of Event Attendees
+Extracts specific attendee info.
+✅ Task Management & Timers
+Action
+Remove Reminders
+Destructively deletes reminders via prompt.
+✅ Task Management & Timers
+Shortcut
+Add from past trips
+Repopulates groceries list from historical items.
+✅ Task Management & Timers
+Shortcut
+Add shortcuts folder to Things
+Creates a project full of deep links to Shortcuts.
+✅ Task Management & Timers
+Shortcut
+Add tasks with Things checklist
+Splits input into tasks and assigns checklists.
+✅ Task Management & Timers
+Shortcut
+Add to Things from Reminders
+Migrates tasks and deletes the originals.
+✅ Task Management & Timers
+Shortcut
+Cancel Timer
+Cancels the next-most timer in the Clock app.
+✅ Task Management & Timers
+Shortcut
+Create daily events
+Generates consecutive calendar blocks.
+✅ Task Management & Timers
+Shortcut
+Focus during this event
+Matches next calendar event and sets a Focus mode duration.
+✅ Task Management & Timers
+Shortcut
+Get Current Timer Info
+Uses Timery to format remaining time on the active timer.
+✅ Task Management & Timers
+Shortcut
+Halfway Timer
+Prompts for a duration, halves it, and runs two timers.
+✅ Task Management & Timers
+Shortcut
+How much have I tracked today?
+Uses Timery/Toggl to sum daily billable hours.
+✅ Task Management & Timers
+Shortcut
+Keep tracking from last time
+Resumes the most recent Timery entry.
+✅ Task Management & Timers
+Shortcut
+Mark project as complete
+Menu to select an Area/Project and close it in Things.
+✅ Task Management & Timers
+Shortcut
+Open all my reminders
+Opens the "All" smart list.
+✅ Task Management & Timers
+Shortcut
+Open any List
+Iterates through Reminders groups to open a list.
+✅ Task Management & Timers
+Shortcut
+Open links from Today
+Parses tasks due today for URLs and opens them.
+✅ Task Management & Timers
+Shortcut
+Open my Assigned reminders
+Filters to tasks delegated to the user.
+✅ Task Management & Timers
+Shortcut
+Open my Completed list
+Shows archived tasks.
+✅ Task Management & Timers
+Shortcut
+Open my Flagged list
+Shows prioritized tasks.
+✅ Task Management & Timers
+Shortcut
+Open my Groceries reminders
+Opens the auto-sorting iOS 17 grocery list.
+✅ Task Management & Timers
+Shortcut
+Open my Scheduled list
+Shows upcoming date-based tasks.
+✅ Task Management & Timers
+Shortcut
+Open my Shared list
+Shows collaborative tasks.
+✅ Task Management & Timers
+Shortcut
+Open my Today list
+Shows current tasks (Morning, Afternoon, Evening).
+✅ Task Management & Timers
+Shortcut
+Open random Things project
+Rolls a dice on Areas/Projects and opens one.
+✅ Task Management & Timers
+Shortcut
+Open Things
+Launches Things across platforms.
+✅ Task Management & Timers
+Shortcut
+Open Things areas
+Menu to pick from high-level Areas.
+✅ Task Management & Timers
+Shortcut
+Open Things for Mac
+Triggers app locally or remotely via SSH.
+✅ Task Management & Timers
+Shortcut
+Open Things project
+Menu to drill down Area -> Project.
+✅ Task Management & Timers
+Shortcut
+Open Things research links
+Opens URLs saved in a specific Area.
+✅ Task Management & Timers
+Shortcut
+Pause The Current Timer
+Halts the next-most timer.
+✅ Task Management & Timers
+Shortcut
+Reset stopwatch
+Clears the Clock app stopwatch.
+✅ Task Management & Timers
+Shortcut
+Resume Timer
+Unpauses the timer.
+✅ Task Management & Timers
+Shortcut
+Search Reminders
+Prompts query and filters the app.
+✅ Task Management & Timers
+Shortcut
+Start A Timer
+Basic prompt to begin a timer.
+✅ Task Management & Timers
+Shortcut
+Start Multiple Timers
+Runs concurrent timers (e.g., 20m Pomodoro + 5m Break).
+✅ Task Management & Timers
+Shortcut
+Start stopwatch
+Begins the Clock app counter.
+✅ Task Management & Timers
+Shortcut
+Stop stopwatch
+Pauses the counter.
+✅ Task Management & Timers
+Shortcut
+Task Countdown Chart
+Generates a widget chart of completed vs total tasks.
+✅ Task Management & Timers
+Shortcut
+Things project template
+Bootstraps a heavy project with headings and tags.
+✅ Task Management & Timers
+Shortcut
+Things Quick Entry Research
+Opens pop-up to save current URL.
+🛠️ Utilities & Miscellany
+Action
+Adjust Date
+Adds/subtracts time from a Date object.
+🛠️ Utilities & Miscellany
+Action
+Get Component of URL
+Extracts scheme, user, host, path, or query.
+🛠️ Utilities & Miscellany
+Action
+Make HTML from Rich Text
+Converts styling into markup.
+🛠️ Utilities & Miscellany
+Action
+Make Markdown from Rich Text
+Converts styling to markdown (like html2text).
+🛠️ Utilities & Miscellany
+Action
+Make Rich Text from Markdown
+Renders markdown.
+🛠️ Utilities & Miscellany
+Shortcut
+Check AirBnB help
+Opens the guest portal.
+🛠️ Utilities & Miscellany
+Shortcut
+Convert time between dates to total seconds
+Calculates Unix timestamp duration.
+🛠️ Utilities & Miscellany
+Shortcut
+Convert time zones
+General utility for switching zones.
+🛠️ Utilities & Miscellany
+Shortcut
+Convert timecode to total seconds
+Math parser for YouTube timestamps (e.g., 01:45:30 -> 6330).
+🛠️ Utilities & Miscellany
+Shortcut
+Copy calendar week
+Returns the current week number and start/end dates.
+🛠️ Utilities & Miscellany
+Shortcut
+Copy calendar year
+Generates an array of all 52 weeks.
+🛠️ Utilities & Miscellany
+Shortcut
+Copy dates from range
+Converts bulk dates into specific formats.
+🛠️ Utilities & Miscellany
+Shortcut
+Copy the time across time zones
+Formats time with emojis for international teams.
+🛠️ Utilities & Miscellany
+Shortcut
+Copy timestamp for Discord
+Generates universal Unix timecodes

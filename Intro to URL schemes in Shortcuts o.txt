@@ -1,0 +1,116 @@
+Intro to URL schemes in Shortcuts on iPhone or iPad
+You can use URL schemes in Shortcuts. A URL scheme is the part of a link that specifies the type of application your device uses to open a URL. Many apps support URL schemes: FaceTime uses URL schemes to place calls when a URL starting with facetime:// is opened, just like Safari handles URLs starting with http://.
+
+You can also open URLs using schemes inside of your shortcuts provided by other apps. To do so, use the Open URL or Open X-Callback URL action.
+
+
+
+Open and create a shortcut using a URL
+scheme on iPhone or iPad
+The Shortcuts URL scheme allows you to open the app, create, run, or edit a shortcut, and interact with
+the Gallery in the Shortcuts app. URL schemes can be used anywhere a URL can be used-your own app,
+in a web browser, or in the command line.
+
+Open Shortcuts using a URL scheme
+. Open the URL shortcuts : / / to launch the app to the state when it was last used.
+
+X
+
+Create a new shortcut using a URL scheme
+. Open the URL shortcuts://create-shortcut to jump to the shortcut editor and to create a new
+shortcut.
+
+X
+
+Open a specific shortcut using a URL scheme
+You can launch the app to a particular shortcut in your collection.
+
+. Open a URL with the following structure: shortcuts://open-shortcut?name=[name], and
+provide the name of the shortcut in the name parameter.
+
+
+
+
+Run a shortcut using a URL scheme on iPhone or iPad
+The Shortcuts URL scheme supports running a shortcut that’s saved in your shortcuts collection. This functionality may be useful in automation systems that extend beyond Shortcuts itself, so that other apps can run a shortcut in your collection. Or you could use the Shortcuts URL scheme in a task manager for running a shortcut as one step in a project. URL schemes can be used anywhere a URL can be used—your own app, in a web browser, or in the command line.
+
+Run a shortcut from a URL
+Open a URL with the following structure: shortcuts://run-shortcut?name=[name]&input=[input]&text=[text]
+
+Use the following parameters in the URL:
+
+name: The name of the shortcut to run.
+
+input (optional): The initial input into the shortcut. There are two input options: a text string or the word clipboard. When the input value is a text string, that text is used. When the input value is clipboard, the contents of the Clipboard are used.
+
+text: If input is set to text, then value of the text parameter is passed as input to the shortcut. If input is set to clipboard, then this parameter is ignored.
+
+By using a text string, you can provide your own URL-encoded text as input to the shortcut. For example, a URL that uses the text “goetta is great” as input to a shortcut named Lookup Goetta would look like this:
+
+shortcuts://run-shortcut?name=Lookup%20Goetta&input=text&text=goetta%20is%20great
+
+A URL to transfer the most recently copied text into a shortcut called Add to Notes would look like this:
+
+shortcuts://run-shortcut?name=Add%20to%20Notes&input=clipboard
+
+Tip: If you’d like to run one shortcut from another shortcut, use the Run Shortcut action instead of a URL scheme. You should only run shortcuts with a URL if you’re integrating from another app outside of Shortcuts.
+
+
+
+
+
+
+Open or search the Shortcuts Gallery using a
+URL scheme on iPhone or iPad
+Shortcuts offers two URL scheme options for interacting with the Gallery: one for opening the Gallery, and
+one for searching the Gallery. URL schemes can be used anywhere a URL can be used-your own app, in a
+web browser, or in the command line.
+
+Open the Gallery from a URL
+. Open a URL with the following structure: shortcuts://gallery
+
+Shortcuts opens, showing you the main page of the Gallery.
+
+×
+
+Search the Gallery from a URL
+. Open a URL with the following structure: shortcuts://gallery/search?query=[query]
+The query parameter determines the URL-encoded keywords to be searched in the Gallery.
+
+For example, if you want to send someone a link to explore shortcuts for photos available in the Gallery,
+you would instruct them to open
+
+shortcuts://gallery/search?query=photos
+
+Use x-callback-url with Shortcuts on iPhone or iPad
+Shortcuts supports x-callback-url, allowing the calling app to receive a response (a callback) when a particular interaction has completed. You can run shortcuts from an x-callback-url using the same parameters as discussed in Run a shortcut using a URL scheme on iPhone or iPad. For example:
+
+shortcuts://x-callback-url/run-shortcut?name=Calculate%20Tip&input=text&text=24.99&x-success=...&x-cancel=...
+
+Per the x-callback-url standard, the following additional parameters can be provided:
+
+x-success (optional): A URL that opens when the interaction is successful—for example, after a shortcut is imported or finished running. If a shortcut is run, a parameter named result is appended to the URL and contains the textual output of the shortcut.
+
+x-cancel (optional): A URL that opens when the interaction is canceled by the user.
+
+x-error (optional): A URL that opens when the interaction fails because an error occurred. A parameter named errorMessage is appended to the URL and contains a description of the error.
+
+With x-success, you can provide a URL that opens after the shortcut successfully finishes running. This could be used in conjunction with a multistep checklist of tasks, wherein you open the x-callback-url to run a shortcut, return to the list, and move on to the next task via URL.
+
+With x-cancel, you can provide a contingency URL to launch if the shortcut stops before it finishes running. Because the shortcut did not complete, no output from the shortcut is provided.
+
+With x-error, you can provide a contingency URL to launch if the shortcut encounters an error while running and fails to finish. In this case, you can kick off a different URL to handle the issue.
+
+
+
+
+
+Use another app’s URL scheme in Shortcuts on iPhone or iPad
+Shortcuts also has the ability to integrate with other apps via their URL schemes. If you want to use an app that has URL schemes but isn’t currently supported with a built-in action, you can construct the URLs manually using the URL action and launch them using the Open URLs action or the Open X-Callback URL action.
+
+Note: Many URL schemes can be hard to implement and debug. The schemes often include a variety of parameters and require text to be URL-encoded which can be difficult to read. That said, exploring URL schemes does provide a deeper range of customization beyond the built-in apps included in Shortcuts.
+
+Contact the developers of your favorite apps to see if they currently use a URL scheme, or ask them to implement URL schemes so you can automate their app in Shortcuts.
+
+
+
